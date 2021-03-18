@@ -1,1 +1,0 @@
-This is a guide and a calendar about what we do!
