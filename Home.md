@@ -4,9 +4,9 @@ This is a guide about what we do as a team!
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
 > Logs of the members: 
 > - [Log-File ΜΑΥΡΟΔΟΝΤΗΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9C%CE%91%CE%A5%CE%A1%CE%9F%CE%94%CE%9F%CE%9D%CE%A4%CE%97%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3) 
-* [Log-File ΘΑΝΟΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%98%CE%91%CE%9D%CE%9F%CE%A3-%CE%91%CE%98%CE%91%CE%9D%CE%91%CE%A3%CE%99%CE%9F%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3)
-* [Log-File ΚΑΜΠΟΥΡΗΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9A%CE%91%CE%9C%CE%A0%CE%9F%CE%A5%CE%A1%CE%97%CE%A3-%CE%A0%CE%91%CE%9D%CE%A4%CE%95%CE%9B%CE%95%CE%97%CE%9C%CE%A9%CE%9D)
-* [Log-File ΚΟΥΤΣΟΚΩΣΤΑΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9A%CE%9F%CE%A5%CE%A4%CE%A3%CE%9F%CE%9A%CE%A9%CE%A3%CE%A4%CE%91%CE%A3-%CE%94%CE%97%CE%9C%CE%97%CE%A4%CE%A1%CE%99%CE%9F%CE%A3)
-* [Log-File ΠΑΠΑΔΟΠΟΥΛΟΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%A0%CE%91%CE%A0%CE%91%CE%94%CE%9F%CE%A0%CE%9F%CE%A5%CE%9B%CE%9F%CE%A3-%CE%91%CE%9B%CE%95%CE%9E%CE%91%CE%9D%CE%94%CE%A1%CE%9F%CE%A3)
+> - [Log-File ΘΑΝΟΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%98%CE%91%CE%9D%CE%9F%CE%A3-%CE%91%CE%98%CE%91%CE%9D%CE%91%CE%A3%CE%99%CE%9F%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3)
+> - [Log-File ΚΑΜΠΟΥΡΗΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9A%CE%91%CE%9C%CE%A0%CE%9F%CE%A5%CE%A1%CE%97%CE%A3-%CE%A0%CE%91%CE%9D%CE%A4%CE%95%CE%9B%CE%95%CE%97%CE%9C%CE%A9%CE%9D)
+> - [Log-File ΚΟΥΤΣΟΚΩΣΤΑΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9A%CE%9F%CE%A5%CE%A4%CE%A3%CE%9F%CE%9A%CE%A9%CE%A3%CE%A4%CE%91%CE%A3-%CE%94%CE%97%CE%9C%CE%97%CE%A4%CE%A1%CE%99%CE%9F%CE%A3)
+> - [Log-File ΠΑΠΑΔΟΠΟΥΛΟΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%A0%CE%91%CE%A0%CE%91%CE%94%CE%9F%CE%A0%CE%9F%CE%A5%CE%9B%CE%9F%CE%A3-%CE%91%CE%9B%CE%95%CE%9E%CE%91%CE%9D%CE%94%CE%A1%CE%9F%CE%A3)
 
 
