@@ -1,1 +1,1 @@
-A project made with :heart: by the members of it, we hope you to enjoy it as much as we did :smile:
+A project made with :heart: by the members of it, we hope you to enjoy it as much as we did :smile: .
