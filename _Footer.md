@@ -1,1 +1,1 @@
-A project made with <3 by the members of the Project, we hope you to enjoy it as much as we did :) 
+A project made with :heart: by the members of the Project, we hope you to enjoy it as much as we did :) 
