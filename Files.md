@@ -1,1 +1,1 @@
-* Excel αρχείο με Functional Requirements και προσχέδιο. [Κατέβασε](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit?ts=60509d6d#gid=0)
+* Excel αρχείο με Functional Requirements και προσχέδιο. [Άνοιξε](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit?ts=60509d6d#gid=0)
