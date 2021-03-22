@@ -1,1 +1,0 @@
-This is a log file about what I do to contribute in the project !
