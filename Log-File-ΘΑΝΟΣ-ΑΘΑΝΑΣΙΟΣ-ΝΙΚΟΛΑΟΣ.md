@@ -1,1 +1,3 @@
----This is the start of my log file about what I do to contribute in the project!---
+--19/3/2021--
+1)Δημιουργία Google Datasheet "Προτάσεις για Functional Requirements" για συλλογή ιδεών.
+-------------
