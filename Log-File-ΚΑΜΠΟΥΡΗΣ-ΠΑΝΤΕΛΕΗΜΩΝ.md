@@ -11,6 +11,5 @@ https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1
 
 # 22/03/2021
 * Δημιουργία προτεινόμενου <b>Database Design</b>: 
-
-[[img/pantelis_database_design.png]]
+![MyDatabaseDesignSuggestion](https://ibb.co/mbMz7QM)
 * Εξαγωγή κώδικα mySQL σε περίπτωση που χρειαστεί
