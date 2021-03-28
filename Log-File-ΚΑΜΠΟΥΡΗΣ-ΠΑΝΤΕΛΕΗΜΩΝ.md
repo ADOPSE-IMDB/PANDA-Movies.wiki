@@ -11,7 +11,8 @@ https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1
 
 # 22/03/2021
 * Δημιουργία προτεινόμενου <b>Database Design</b>: 
-![MyDatabaseDesignSuggestion](https://i.ibb.co/xXR5QVR/pantelis-database-design.png)
+
+https://i.ibb.co/xXR5QVR/pantelis-database-design.png
 * Εξαγωγή <b>κώδικα mySQL</b> σε περίπτωση που χρειαστεί
 
 # 27/03/2021
@@ -20,5 +21,6 @@ https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1
 
 https://trello.com/b/4veduz0q
 * Δημιουργία προτεινόμενου <b>ER Database Diagram</b>: 
-![MyERDiagramSuggestion](https://i.ibb.co/Hx4sDXk/er-diagram.png)
+
+https://i.ibb.co/Hx4sDXk/er-diagram.png
 * Πειραματισμός με mySQL Database <b>Connectivity</b>, όσο αφορά τον server users αλλά και το .NET 
