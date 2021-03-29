@@ -2,6 +2,7 @@ Welcome to the **IMDB** wiki!
 This is a guide about what we do as a **team**!
 * [Roles](https://github.com/ADOPSE-IMDB/IMDB/wiki/Roles)
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
+* [Database Design](https://i.ibb.co/xXR5QVR/pantelis-database-design.png) and [ER Database Diagram](https://i.ibb.co/Hx4sDXk/er-diagram.png)
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=180789844)
 > Logs of the members: 
 > - [Log-File ΜΑΥΡΟΔΟΝΤΗΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9C%CE%91%CE%A5%CE%A1%CE%9F%CE%94%CE%9F%CE%9D%CE%A4%CE%97%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3) 
