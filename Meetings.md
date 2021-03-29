@@ -10,4 +10,7 @@
 3. Κάναμε χρήση του προγράμματος GitHub για Desktop γιατί αντιμετωπίσαμε τεχνικά προβλήματα με τις ενσωματωμένες επιλογές που έδινε το Visual Studio για το git.
 4. Ορίσαμε οι front-end να αρχίσουν σιγά σιγά να στήνουν το interface με το προσχέδιο που υπάρχει στο excel [αρχείο](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit?ts=60509d6d#gid=0). 
 5. Ορίσαμε οι back-end να προγραμματίσουν ένα ακόμα meeting σύντομα με σκοπό να παρουσιαστεί το διάγραμμα er και τα στοιχεία γενικά που θα περιλαμβάνει η βάση μας για το προject.
-6. Ανατέθηκε στον UX-Designer να φτιάξει καλύτερα και να τροποποιήσει το αρχείο με το [Functional requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit?ts=60509d6d#gid=0) .
+6. Ανατέθηκε στον UX-Designer να φτιάξει καλύτερα και να τροποποιήσει το αρχείο με το [Functional requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit?ts=60509d6d#gid=0).
+
+# 3/29/2021
+1. Πραγματοποιήθηκε meeting στις 1 το μεσημέρι μεταξύ του Μαυροδόντη και του Καμπούρη για οριστικοποίηση ER datagram και database design.
