@@ -8,4 +8,4 @@
 # 27/3/2021
 * Πειραματισμός με σύνδεση βάσης MySQL με σύνδεση μέσω .NET και δημιουργία πρόχειρου πίνακα στην βάση δεδομένων.
 # 29/3/2021 
-* Ορισ
+* Οριστικοποίηση τελικού σχεδίου ER [Εικόνα ER](https://drive.google.com/file/d/1Hl0gSj7c4FiDgiZ862GY1mpLO62cmwkQ/view?usp=sharing) και ολοκλήρωση του database design [Εικόνα Database-Design](https://drive.google.com/file/d/19cTuL_g696a35DxvTNrb2AuAlnla0Ypk/view?usp=sharing)!
