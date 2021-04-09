@@ -16,7 +16,7 @@ https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sha
 
 # 27/03/2021
 * Δημιουργία φύλλου στο <b>Google Spreadsheet</b> για τα συνοπτικά τελικά <b>Functional Requirements</b>
-* Δημιουργία <b>Progress and Management Board</b> με με το online εργαλείο <b>Trello</b> όπου αναγράφονται τα τελικά <b>Functional Requirements</b>, η κατάσταση υλοποίησης τους και άλλα tasks:
+* Δημιουργία <b>Progress and Management Board</b> με το online εργαλείο <b>Trello</b> όπου αναγράφονται τα τελικά <b>Functional Requirements</b>, η κατάσταση υλοποίησης τους και άλλα tasks:
 
 https://trello.com/b/4veduz0q
 
@@ -30,6 +30,7 @@ https://trello.com/b/4veduz0q
 * Τροποποίηση Database Design και ER Diagram (version 2)
 
 https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing
+* Τροποποίηση <b>Mock Up</b> για διόρθωση λεπτομερειών, προσθήκη on click συμβάντων και προετοιμασία για <b>παρουσίαση</b> του online εργαλείου στην διάλεξη
 
 # 08/04/2021
 * Πειραματισμός με mySQL Database <b>Connectivity</b>, όσο αφορά τον server Users. Δεν βρέθηκε λύση για απομακρυσμένη σύνδεση (ίσως λόγω ρυθμίσεων του server)
