@@ -4,7 +4,7 @@
 
 # 19/03/2021
 * Πλοήγηση στο [IMDb](https://www.imdb.com/) για <b>γενικές ιδέες</b>
-* Δημιουργία <b>Mock Up</b> με το online εργαλείο <b>Figma</b>: 
+* Δημιουργία αρχικού πρωτότυπου <b>Mock Up</b> με το online εργαλείο <b>Figma</b>: 
 
 https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1
 * Άντληση προτεινόμενων <b>Functional Requirements</b> από το Mock Up
