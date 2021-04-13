@@ -1,1 +1,25 @@
----This is the start of my log file about what I do to contribute in the project!---
+# 23/4/2021
+* Δημιουργία Main form για τις ταινίες 
+* Πειραματισμός για δυναμικό φόρτωμα της main με PictureBox για την κάθε ταινία
+
+# 25/4/2021
+* Κατέληξα στο να έχω μια main form και άλλες forms για τις ταινίες, profile , favorite που θα ανοίγουν μέσα σε ένα πάνελ της main  
+* Πειραματισμός drop down menu με τα κουμπιά για Profile και Log Out
+
+# 28/4/2021
+* Έφτιαξα τη Movies form που θα γεμίζει δυναμικά  με PictureBox
+
+# 3/4/2021
+* Δημιουργία forms για Profile και Favorite 
+* Πειραματισμός   για την εναλλαγή από το ένα form στο άλλο
+
+# 5/4/2021
+* Μορφοποίηση της Favorite 
+
+# 8/4/2021
+* Δημιουργία Form CurrentMovie για να εμφανίζει την ταινία που θα επιλέγει ο χρήστης  και μορφοποίηση  
+* Δημιουργία onclick event σε κάθε PictureBox ώστε να ανοίγει το CurrentMovie form
+
+# 10/4/2021
+* Πάλι πειραματισμός με drop down menu ώστε να κλείνει όταν ο χρήστης πατάει σε καποιο αλλο σημείο της εφαρμογής  
+
