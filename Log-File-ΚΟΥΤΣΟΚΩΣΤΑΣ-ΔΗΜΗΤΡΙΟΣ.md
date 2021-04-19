@@ -1,1 +1,20 @@
----This is the start of my log file about what I do to contribute in the project!---
+# **25/3/2021**
+
+* Δημιουργία Login-Register forms και αρχική σχεδίαση
+* Πειραματισμός με τις λειτουργίες του Visual Studio
+
+# **28/3/2021**
+
+* Συνέχεια επεξεργασίας Login και Register 
+
+# **3/4/2021**
+
+* Αρχικά στάδια Profile
+
+# **9/4/2021**
+
+* Επεξεργασία Profile
+
+# **16/4/2021**
+
+* Επεξεργασία Login και Register μετά τη σύνδεση με βάση
