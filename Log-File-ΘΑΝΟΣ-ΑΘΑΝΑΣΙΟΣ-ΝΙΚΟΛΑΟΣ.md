@@ -16,3 +16,4 @@
 4. Eπεξεργασία Google Sheet "ADOPSE_IMDB". Δημιουργία sheet "Effort Summary".
 # 20/4/2021
 1. Επεξεργασία Google Document "Movies". Προσθήκη ταινιών και επεξεργασία πληροφοριών.
+2. Δημιουργία Google Sheet "Movies-All". Δημιουργία και επεξεργασία sheet "Movie Info" για πιο συγκεκριμένες πληροφορίες των ταινιών.
