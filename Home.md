@@ -1,5 +1,8 @@
 Welcome to the **IMDB** wiki!
 This is a guide about what we do as a **team**!
+Στην περίοδο του εαρινού εξαμήνου του 2021, στα πλαίσια του μαθήματος ΑΔΟΠΣΕ αναλάβαμε την δημιουργία του παρόντος Project.
+Πρόκειται για μία Desktop εφαρμογή η οποία με τη βοήθεια μίας βάσης δεδομένων μιμείται λειτουργίες σαν αυτές του γνωστού web application IMDb.
+Στην εφαρμογή μας ο χρήστης μπορεί να δημιουργήσει λογαριασμό, να συνδεθεί, να αναζητήσει ταινίες, να μάθει πληροφορίες για αυτές, να τις αποθηκεύσει στη λίστα του, να τις βαθμολογήσει, να δει το profil του και να επεξεργαστεί τις πληροφορίες του.
 * [Roles](https://github.com/ADOPSE-IMDB/IMDB/wiki/Roles)
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891)
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
