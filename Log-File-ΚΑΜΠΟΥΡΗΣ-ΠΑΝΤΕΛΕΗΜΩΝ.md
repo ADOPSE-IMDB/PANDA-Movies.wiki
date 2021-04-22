@@ -1,30 +1,27 @@
-#Main Tasks Done:
-* Prototype <b>Mock-Up Design</b>
-* Database Design
-* Information Retrieval with <b>Lucene</b>
-* [sdf](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
+# Main Tasks Done:
+* [Prototype <b>Mock-Up Design</b>](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
+* [Database <b>Design</b>](https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database/Design_ER)
+* [Information Retrieval with <b>Lucene</b>]()
+* [Μέθοδοι για εύκολες και γρήγορες <b>εκτελέσεις mySQL Qyeries</b>](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
+* Ανάπτυξη κλάσεων αντικειμένων και <b>Back-End</b> μεθόδων για λήψη και ενημέρωση πληροφοριών από την βάση.
+
+View all [my Commits](https://github.com/ADOPSE-IMDB/IMDB/commits?author=Ntelos)
 
 ---This is the start of my log file about what I do to contribute in the project!---
 # 16/03/2021 
-* Δημιουργία <b>Google Spreadsheet</b> για οργάνωση ομάδας και συλλογή <b>Functional Requirements</b>
+* Δημιουργία [<b>Google Worksheet</b>](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891) για οργάνωση ομάδας και συλλογή <b>Functional Requirements</b>
 
 # 19/03/2021
 * Πλοήγηση στο [IMDb](https://www.imdb.com/) για <b>γενικές ιδέες</b>
-* Δημιουργία αρχικού πρωτότυπου <b>Mock Up</b> με το online εργαλείο <b>Figma</b>: 
-
-https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1
+* Δημιουργία αρχικού πρωτότυπου <b>Mock Up</b> με το online εργαλείο [<b>Figma</b>](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
 * Άντληση προτεινόμενων <b>Functional Requirements</b> από το Mock Up
 
 # 22/03/2021
-* Δημιουργία προτεινόμενου (version 1) <b>Database Design</b> και <b>ER Database Diagram</b>: 
-
-https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing
+* Δημιουργία προτεινόμενου ([version 1](https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing)) <b>Database Design</b> και <b>ER Database Diagram</b>: 
 
 # 27/03/2021
 * Δημιουργία φύλλου στο <b>Google Spreadsheet</b> για τα συνοπτικά τελικά <b>Functional Requirements</b>
-* Δημιουργία <b>Progress and Management Board</b> με το online εργαλείο <b>Trello</b> όπου αναγράφονται τα τελικά <b>Functional Requirements</b>, η κατάσταση υλοποίησης τους και άλλα tasks:
-
-https://trello.com/b/4veduz0q
+* Δημιουργία <b>Progress and Management Board</b> με το online εργαλείο [<b>Trello</b>](https://trello.com/b/4veduz0q) όπου αναγράφονται τα τελικά <b>Functional Requirements</b>, η κατάσταση υλοποίησης τους και άλλα tasks:
 
 # 29/03/2021
 * Επαφή με Νικόλαο Μαυροδόντη για συζήτηση προτάσεων πάνω στη σχεδίαση της <b>Βάσης Δεδομένων</b>
@@ -33,13 +30,25 @@ https://trello.com/b/4veduz0q
 * Έρευνα σε μηχανές αναζήτησης για εύρεση πρωτότυπου προτεινόμενου ονόματος <b>Project</b>
 
 # 04/04/2021
-* Τροποποίηση Database Design και ER Diagram (version 2)
+* Τροποποίηση Database Design και ER Diagram ([version 2](https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing))
 
-https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing
-* Τροποποίηση <b>Mock Up</b> για διόρθωση λεπτομερειών, προσθήκη on click συμβάντων και προετοιμασία για <b>παρουσίαση</b> του online εργαλείου στην διάλεξη
+* Τροποποίηση [<b>Mock Up</b>](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1) για διόρθωση λεπτομερειών, προσθήκη on click συμβάντων και προετοιμασία για <b>παρουσίαση</b> του online εργαλείου στην διάλεξη
 
 # 08/04/2021
-* Πειραματισμός με mySQL Database <b>Connectivity</b>, όσο αφορά τον server Users. Δεν βρέθηκε λύση για απομακρυσμένη σύνδεση (ίσως λόγω ρυθμίσεων του server)
+* Πειραματισμός με mySQL Database <b>Connectivity</b>, όσο αφορά τον server Users.
 * Υλοποίηση αρχείων με κώδικα <b>mySQL</b> για δημιουργία της Βάσης Δεδομένων τοπικά:
 
 https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database
+# 19/04/2021
+* Επικοινωνία με Παπαδόπουλο τις δύο προηγούμενες μέρες για συζήτηση πάνω σε θέματα σύνδεσης back και front development
+* Ανάπτυξη κλάσεων αντικειμένων για τους πίνακες της βάσης. [Check](https://github.com/ADOPSE-IMDB/IMDB/tree/main/IMDB/Pantelis/Classes)
+* Ανάπτυξη κώδικα για γρήγορη και εύκολη εκτέλεση mySQL Queries. [Check](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
+* Ανάπτυξη κώδικα για λήψη κορυφαίων ταινιών και ταινιών επιλεγμένου εύρους (και άλλων πιο απλών περιπτώσεων) και αποστολή στο Front-End σε Object Array [Check](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Pantelis/Modules/MovieMod.vb)
+
+# 21/04/2021
+* Συγκέντρωση και οργάνωση <b>Work Packages</b> στο [Worksheet](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891)
+
+# 22/04/2021
+* Επικοινωνία με Μαυροδόντη για προσφορά βοήθειας στην υλοποίηση της μεθόδου εμφάνισης αποθηκευμένων ταινιών του συνδεδεμένου χρήστη.
+* Ανάπτυξη μεθόδου για update πεδίων του συνδεδεμένου χρήστη στη βάση. [Commit](https://github.com/ADOPSE-IMDB/IMDB/commit/82b158f543d7c19784e3b1a708da4cd64b92ae85)
+* Τροποποίηση Database Design και ER Diagram ([version 3](https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing))
