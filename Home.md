@@ -1,9 +1,9 @@
 Welcome to the **IMDB** wiki!
 This is a guide about what we do as a **team**!
 * [Roles](https://github.com/ADOPSE-IMDB/IMDB/wiki/Roles)
+* [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891)
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
 * [Trello](https://trello.com/b/4veduz0q) and Discord Server for Communication
-* [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=180789844)
 * [Mock Up Prototype UI Design](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
 * [Database Design/ER/Code](https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database)
 > Logs of the members: 
