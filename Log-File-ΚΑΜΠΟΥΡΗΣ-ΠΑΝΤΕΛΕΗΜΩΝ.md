@@ -1,3 +1,9 @@
+#Main Tasks Done:
+* Prototype <b>Mock-Up Design</b>
+* Database Design
+* Information Retrieval with <b>Lucene</b>
+* [sdf](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
+
 ---This is the start of my log file about what I do to contribute in the project!---
 # 16/03/2021 
 * Δημιουργία <b>Google Spreadsheet</b> για οργάνωση ομάδας και συλλογή <b>Functional Requirements</b>
