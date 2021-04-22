@@ -5,9 +5,8 @@
 * [Μέθοδοι για εύκολες και γρήγορες <b>εκτελέσεις mySQL Qyeries</b>](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
 * Ανάπτυξη κλάσεων αντικειμένων και <b>Back-End</b> μεθόδων για λήψη και ενημέρωση πληροφοριών από την βάση.
 
-View all [my Commits](https://github.com/ADOPSE-IMDB/IMDB/commits?author=Ntelos)
+Δείτε όλα τα Commits μου [εδώ](https://github.com/ADOPSE-IMDB/IMDB/commits?author=Ntelos) ή κοιτάξτε παρακάτω την <b>δραστηριότητα μου</b> πάνω στο <b>Project</b>
 
----This is the start of my log file about what I do to contribute in the project!---
 # 16/03/2021 
 * Δημιουργία [<b>Google Worksheet</b>](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891) για οργάνωση ομάδας και συλλογή <b>Functional Requirements</b>
 
