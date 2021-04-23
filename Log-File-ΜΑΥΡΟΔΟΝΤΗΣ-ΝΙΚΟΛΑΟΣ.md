@@ -44,5 +44,6 @@ SELECT   @row_number:=@row_number+1 AS row_number,user_id,movie_id,title,year,de
                       inner join Users as U on M.user_id=@0
                       group by movie_id
                       having 
-                      count(movie_id) >1 and row_number between @1 and @2```
-# 22/3/2021 
+                      count(movie_id) >1 and row_number between @1 and @2
+```
+# 28/5/2021 
