@@ -45,3 +45,5 @@ SELECT   @row_number:=@row_number+1 AS row_number,user_id,movie_id,title,year,de
                       group by movie_id
                       having 
                       count(movie_id) >1 and row_number between @1 and @2```
+---This is the start of my log file about what I do to contribute in the project!---
+# 22/3/2021 
