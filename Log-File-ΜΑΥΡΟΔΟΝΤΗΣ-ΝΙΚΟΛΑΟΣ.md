@@ -37,7 +37,7 @@
 * Προσαρμόστηκε ανάλογα ο κώδικας για να είναι πιο κατανοητός.
 * Έγινε προσθήκη μεθόδου για να γίνεται καταμέτρηση των γραμμών των ταινιών που ανήκουν στα αγαπημένα για να μπορεί το front-end να επεξεργαστεί πιο εύκολα τα στοιχεία που θα εμφανίζονται στον χρήστη.
 * Έγινε προσθήκη ενός sql ερωτήματος ώστε και αυτό να κάνει αρίθμηση τα αποτελέσματα που εμφανίζονται στον συγκεκριμένο πίνακα της βάσης.
-```mysql
+* ```mysql
 SET @row_number = 0;   
 SELECT   @row_number:=@row_number+1 AS row_number,user_id,movie_id,title,year,description,rating,Mo.image_url from MovieFavorites AS M
                       inner join Movies as Mo on Mo.id=M.movie_id
