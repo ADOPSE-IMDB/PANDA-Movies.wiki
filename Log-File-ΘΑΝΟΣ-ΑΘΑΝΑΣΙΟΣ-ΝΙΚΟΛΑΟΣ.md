@@ -26,3 +26,4 @@
 2. Συνάντηση για συμπλήρωση Functional Requirements,Work Packages, Effort Summary στο Google Sheet "ADOPSE_IMDB". 
 3. Διόρθωση Google Sheet "ADOPSE-IMDB-INFO".
 # 23/4/2021
+1. Συλλογή εικόνων για κάθε ταινία σε αρχείο.
