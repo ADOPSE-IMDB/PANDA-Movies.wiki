@@ -10,6 +10,7 @@ This is a guide about what we do as a **team**!
 * [Trello](https://trello.com/b/4veduz0q) and Discord Server for Communication
 * [Mock Up Prototype UI Design](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
 * [Database Design/ER/Code](https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database)
+* [More Info](https://docs.google.com/spreadsheets/d/1Ds0RkIrE8mH0eofiEjmvFqZHz644Am_4LCpba5_pdvU/edit?usp=sharing)
 > Logs of the members: 
 > - [Log-File ΜΑΥΡΟΔΟΝΤΗΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%9C%CE%91%CE%A5%CE%A1%CE%9F%CE%94%CE%9F%CE%9D%CE%A4%CE%97%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3) 
 > - [Log-File ΘΑΝΟΣ](https://github.com/ADOPSE-IMDB/IMDB/wiki/Log-File-%CE%98%CE%91%CE%9D%CE%9F%CE%A3-%CE%91%CE%98%CE%91%CE%9D%CE%91%CE%A3%CE%99%CE%9F%CE%A3-%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9F%CE%A3)
