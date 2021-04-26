@@ -52,3 +52,7 @@ https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database
 * Ανάπτυξη μεθόδου για update πεδίων του συνδεδεμένου χρήστη στη βάση. [Commit](https://github.com/ADOPSE-IMDB/IMDB/commit/82b158f543d7c19784e3b1a708da4cd64b92ae85)
 * Τροποποίηση Database Design και ER Diagram ([version 3](https://drive.google.com/drive/folders/1BJliZtFSknjbmAbZjRopw2cgn84s2NC-?usp=sharing))
 * Ενημέρωση Project Description στην κεντρική σελίδα του Wiki
+
+# 25/04/2021
+* Πρόταση ιδέας νέας λειτουργίας και ανάληψη παραγωγής της: Ο συνδεδεμένος χρήστης από την σελίδα με τις αποθηκευμένες τους ταινίες θα μπορεί πληκτρολογώντας το username ενός ή και παραπάνω χρηστών να δει ποιες ταινίες έχουν από κοινού αποθηκευμένες στις λίστες του. Κάτι τέτοιο θα βοηθούσε να έρθουν γρήγορα σε απόφαση για το ποια ταινία να δουν μαζί, ώστε να επιλέξουν κάποια που έχουν αποθηκεύσει όλοι τους
+* Δημιουργία τοπικών δοκιμών όσο αφορά το Lucene Indexing και Query Search
