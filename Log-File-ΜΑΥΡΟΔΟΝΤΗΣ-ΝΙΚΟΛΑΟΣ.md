@@ -45,7 +45,7 @@
                       group by movie_id
                       having 
                       count(movie_id) >1 and row_number between @1 and @2
-```
+```mysql
 
 # 26/4/2021
 * Έκανα ένα meeting με τον Παπαδόπουλο Αλέξανδρο για να μιλήσουμε για τους κώδικες λίγο που άλλαξαν, να ορίσουμε καινούργια features στο πρόγραμμα μας που ενδέχεται να υλοποιήσουμε όπως follow User.
