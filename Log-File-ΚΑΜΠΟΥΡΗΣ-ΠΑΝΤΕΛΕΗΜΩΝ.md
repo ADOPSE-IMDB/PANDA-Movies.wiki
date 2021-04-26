@@ -1,7 +1,8 @@
 # Main Tasks Done:
 * [Prototype <b>Mock-Up Design</b>](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
 * [Database <b>Design</b>](https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database/Design_ER)
-* [Information Retrieval with <b>Lucene</b>]()
+* [Information Retrieval με <b>Lucene</b>]()
+* [Ανάπτυξη <b>Πρωτότυπης Ιδέας</b> για εύρεση κοινών αποθηκευμένων ταινιών στο WatchList πολλαπλών χρηστών]()
 * [Μέθοδοι για εύκολες και γρήγορες <b>εκτελέσεις mySQL Qyeries</b>](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
 * Ανάπτυξη κλάσεων αντικειμένων και <b>Back-End</b> μεθόδων για λήψη και ενημέρωση πληροφοριών από την βάση.
 
