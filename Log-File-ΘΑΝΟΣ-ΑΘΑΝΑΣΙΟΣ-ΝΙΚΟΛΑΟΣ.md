@@ -29,3 +29,7 @@
 1. Συλλογή εικόνων για κάθε ταινία σε αρχείο.
 2. Επεξεργασία Google Document "Movies". Προσθήκη επιπλέον ταινιών και επεξεργασία πληροφοριών.
 3. Επεξεργασία google sheet "ADOPSE-IMDB-INFO" sheet "Movie Info". Προσθήκη επιπλέον ταινιών και επεξεργασία πληροφοριών.
+# 29/4/2021
+1. Δημιουργία Google Sheet "Movies-Num". Αρίθμηση κατηγοριών ταινιών και ηθοποιών.
+2. Επεξεργασία Google Sheet "Movies-Num". Δημιουργία Sheet "Genres.No" και "Actors.No" για τα παραπάνω.
+3. Ολοκλήρωση Sheets "Movies-No" και "Actors.No".
