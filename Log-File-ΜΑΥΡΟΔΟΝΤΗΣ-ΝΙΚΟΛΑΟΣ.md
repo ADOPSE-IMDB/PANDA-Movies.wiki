@@ -52,7 +52,8 @@
 # 1/5/2021
 * Έκανα meeting με τον Παντελή Καμπούρη, ασχοληθήκαμε πάνω στο θέμα του trigger που αφορά την αξιολόγηση ταινιών.
 * Φτιάξαμε το ανάλογο trigger.
-```mysqlCREATE DEFINER=`it185223`@`%` TRIGGER `it185223`.`UserRating_AFTER_INSERT` AFTER INSERT ON `UserRating` FOR EACH ROW
+```mysql
+CREATE DEFINER=`it185223`@`%` TRIGGER `it185223`.`UserRating_AFTER_INSERT` AFTER INSERT ON `UserRating` FOR EACH ROW
 BEGIN
 	SET @COUNT=(SELECT COUNT(*) FROM UserRating WHERE (movie_id=NEW.movie_id));
     SET @SUM=(Select SUM(rating) from UserRating where (movie_id=NEW.movie_id));
