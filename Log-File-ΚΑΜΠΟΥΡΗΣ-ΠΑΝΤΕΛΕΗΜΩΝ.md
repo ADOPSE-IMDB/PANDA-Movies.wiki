@@ -1,8 +1,8 @@
 # Main Tasks Done:
 * [Prototype <b>Mock-Up Design</b>](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
 * [Database <b>Design</b>](https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database/Design_ER)
-* [Information Retrieval με <b>Lucene</b>]()
-* [Ανάπτυξη <b>Πρωτότυπης Ιδέας</b> για εύρεση κοινών αποθηκευμένων ταινιών στο WatchList πολλαπλών χρηστών]()
+* [Information Retrieval με <b>Lucene</b>](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Search/LuceneSearch.vb)
+* [Ανάπτυξη <b>Πρωτότυπης Ιδέας</b> για εύρεση κοινών αποθηκευμένων ταινιών στο WatchList πολλαπλών χρηστών](https://github.com/ADOPSE-IMDB/IMDB/commit/1b3bf51f45c99c33bff52626521837ba00edd00f#diff-dc8ddc9ea1f76a2e2b356fec06313f4807cb0e812f599e00d104b01a289b3d3c)
 * [Μέθοδοι για εύκολες και γρήγορες <b>εκτελέσεις mySQL Qyeries</b>](https://github.com/ADOPSE-IMDB/IMDB/blob/17a1653edc40f9b53bd03c592a0bb239b35ffa4b/IMDB/Pantelis/Connection.vb)
 * Ανάπτυξη κλάσεων αντικειμένων και <b>Back-End</b> μεθόδων για λήψη και ενημέρωση πληροφοριών από την βάση.
 
@@ -57,3 +57,10 @@ https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database
 # 25/04/2021
 * Πρόταση ιδέας νέας λειτουργίας και ανάληψη παραγωγής της: Ο συνδεδεμένος χρήστης από την σελίδα με τις αποθηκευμένες τους ταινίες θα μπορεί πληκτρολογώντας το username ενός ή και παραπάνω χρηστών να δει ποιες ταινίες έχουν από κοινού αποθηκευμένες στις λίστες του. Κάτι τέτοιο θα βοηθούσε να έρθουν γρήγορα σε απόφαση για το ποια ταινία να δουν μαζί, ώστε να επιλέξουν κάποια που έχουν αποθηκεύσει όλοι τους
 * Δημιουργία τοπικών δοκιμών όσο αφορά το Lucene Indexing και Query Search
+
+#27/04/2021
+* Υλοποίηση όλων των μεθόδων που μπορεί να μας φανούν χρήσιμες, όσο αφορά την αναζήτηση ταινιών με την χρήση Lucene.NET [Check](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Search/LuceneSearch.vb)
+* Υλοποίηση μεθόδου που δέχεται τα username δύο χρηστών και επιστρέφει τις ταινίες που έχουν κοινώς αποθηκευμένες στις λίστες τους. [Commit](https://github.com/ADOPSE-IMDB/IMDB/commit/1b3bf51f45c99c33bff52626521837ba00edd00f#diff-dc8ddc9ea1f76a2e2b356fec06313f4807cb0e812f599e00d104b01a289b3d3c)
+
+#01/05/2021
+* Επικοινωνία με Μαυροδόντη για προσφορά βοήθειας στην υλοποίηση του trigger στην βάση δεδομένων για την ενημέρωση του rating των ταινιών κάθε φορά που κάποιος χρήστης αξιολογεί μία ταινία.
