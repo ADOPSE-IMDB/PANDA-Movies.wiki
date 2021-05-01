@@ -53,15 +53,15 @@
 * Έκανα meeting με τον Παντελή Καμπούρη, ασχοληθήκαμε πάνω στο θέμα του trigger που αφορά την αξιολόγηση ταινιών.
 * Φτιάξαμε το ανάλογο trigger.
 ```mysql
-CREATE DEFINER=`it185223`@`%` TRIGGER `it185223`.`UserRating_AFTER_INSERT` AFTER INSERT ON `UserRating` FOR EACH ROW
-BEGIN
+        CREATE DEFINER=`it185223`@`%` TRIGGER `it185223`.`UserRating_AFTER_INSERT` AFTER INSERT ON `UserRating` FOR EACH ROW
+        BEGIN
 	SET @COUNT=(SELECT COUNT(*) FROM UserRating WHERE (movie_id=NEW.movie_id));
     SET @SUM=(Select SUM(rating) from UserRating where (movie_id=NEW.movie_id));
 	Update Movies
     SET Movies.rating = @SUM /@count
     where Movies.id=New.movie_id;
     
-END
+         END
 
 * Συζητήσαμε τι συμφέρει περισσότερο όσον αφορά την αξιολόγηση ταινιών (Ο χρήστης θα έχει δικαίωμα να αξιολογήσει μόνο μια φορά).
 * Μιλήσαμε για το τι απομένει να υλοποιήσουμε.
