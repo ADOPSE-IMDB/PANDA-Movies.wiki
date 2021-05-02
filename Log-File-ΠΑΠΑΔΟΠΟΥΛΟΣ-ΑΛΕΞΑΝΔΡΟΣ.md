@@ -39,7 +39,7 @@
 * Επικοινωνία με [ΚΑΜΠΟΥΡΗ](https://github.com/ntelos) τις δύο προηγούμενες μέρες για συζήτηση πάνω σε θέματα σύνδεσης back και front development
 
 # 22/4/2021
-* Τελειοποίησα την Main και το πως θα εμφανίζονται όλες οι ταινίες [{Veiw Code}](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Main/Main.vb)
+* Τελειοποίησα την Main και το πως θα εμφανίζονται όλες οι ταινίες [{View Code}](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Main/Main.vb)
 * Διαμορφωσα την Favorite/MyList  ώστε να είναι έτοιμη οταν πάρω τα κατάλληλα δεδομένα άπο την βάση 
 
 # 23/4/2021
