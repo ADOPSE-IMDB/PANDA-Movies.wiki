@@ -25,7 +25,7 @@
 
 
 # 15/4/2021
-* Δημιουργία LoadPictureBox class για την μέθοδο Load που δημηουργει PictureBox και της  AllMoviesClick που διαχειρίζεται όλα τα click σε κάθε ταινία [{Veiw Code}](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Main/LoadPictureBox.vb)
+* Δημιουργία LoadPictureBox class για την μέθοδο Load που δημηουργει PictureBox και της  AllMoviesClick που διαχειρίζεται όλα τα click σε κάθε ταινία [{View Code}](https://github.com/ADOPSE-IMDB/IMDB/blob/main/IMDB/Main/LoadPictureBox.vb)
 * Μορφοποίηση της MoviesForm ώστε να βάζει τις ταινίες από την βάση σε ένα arraylist (για τεστ)  και σωστή εμφάνιση των ταινιών στο onclick event για την CurremtMovie 
 
 # 16/4/2021
