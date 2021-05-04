@@ -63,4 +63,4 @@ https://github.com/ADOPSE-IMDB/IMDB/tree/main/Database
 * Υλοποίηση μεθόδου που δέχεται τα username δύο χρηστών και επιστρέφει τις ταινίες που έχουν κοινώς αποθηκευμένες στις λίστες τους. [Commit](https://github.com/ADOPSE-IMDB/IMDB/commit/1b3bf51f45c99c33bff52626521837ba00edd00f#diff-dc8ddc9ea1f76a2e2b356fec06313f4807cb0e812f599e00d104b01a289b3d3c)
 
 # 01/05/2021
-* Επικοινωνία με Μαυροδόντη για προσφορά βοήθειας στην υλοποίηση του trigger στην βάση δεδομένων για την ενημέρωση του rating των ταινιών κάθε φορά που κάποιος χρήστης αξιολογεί μία ταινία.
+* Επικοινωνία με Μαυροδόντη για προσφορά βοήθειας στην υλοποίηση ενός <b>trigger</b> στην βάση δεδομένων για την ενημέρωση του rating των ταινιών κάθε φορά που κάποιος χρήστης αξιολογεί μία ταινία. [Check](https://github.com/ADOPSE-IMDB/IMDB/blob/main/Database/TriggerUserRating.txt)
