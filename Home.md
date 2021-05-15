@@ -6,6 +6,8 @@ This is a guide about what we do as a **team**!
 Στην εφαρμογή μας ο χρήστης μπορεί να δημιουργήσει λογαριασμό, να συνδεθεί, να αναζητήσει ταινίες, να μάθει πληροφορίες για αυτές, να τις αποθηκεύσει στη λίστα του, να δεις κοινές αποθηκευμένες ταινίες με άλλους χρήστες, να τις βαθμολογήσει, να δει το profile του και να επεξεργαστεί τις πληροφορίες του.
 * [Roles](https://github.com/ADOPSE-IMDB/IMDB/wiki/Roles)
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891)
+* [Meet the Team Presentation]()
+* [Executive Summary]()
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
 * [Trello](https://trello.com/b/4veduz0q) and Discord Server for Communication
 * [Mock Up Prototype UI Design](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
