@@ -8,7 +8,7 @@ This is a guide about what we do as a **team**!
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1i0ECOdKzG_yAgOFazKm6OzpXlDusiqSVYM21RXw287I/edit#gid=397651891)
 * [Meet the Team Presentation]()
 * [Executive Summary](https://github.com/ADOPSE-IMDB/PANDA-Movies/blob/main/ExecutiveSummary)
-* [Milestone about the Project](https://github.com/ADOPSE-IMDB/PANDA-Movies/tree/main/Milestone)
+* [Milestone of the Project](https://github.com/ADOPSE-IMDB/PANDA-Movies/tree/main/Milestone)
 * [Meetings](https://github.com/ADOPSE-IMDB/IMDB/wiki/Meetings)
 * [Trello](https://trello.com/b/4veduz0q) and Discord Server for Communication
 * [Mock Up Prototype UI Design](https://www.figma.com/file/kOPUD3kawrE6mbc9t7DplG/IMDb-Mock-Up?node-id=0%3A1)
